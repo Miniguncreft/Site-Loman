@@ -10,10 +10,13 @@ const CATALOGO = [
   { id:"andaime1x1", nome:"Andaime tubular 1x1", categoria:"Andaimes", preco:0.6, tags:["Módulo"], img:"assets/equipamentos/andaime1x1.png" },
   { id:"andaime1x150", nome:"Andaime tubular 1x1,50", categoria:"Andaimes", preco:0.6, tags:["Módulo"], img:"assets/equipamentos/andaime1x150.png" },
   { id:"piso", nome:"Piso plataforma", categoria:"Andaimes", preco:1.0, tags:["Plataforma"], img:"assets/equipamentos/piso.png" },
+  { id:"piso1x0,33", nome:"Piso plataforma 1x0,33", categoria:"Andaimes", preco:1.0, tags:["Plataforma"], img:"assets/equipamentos/piso1x0,33.png" },
   { id:"sapata", nome:"Sapata ajustável", categoria:"Andaimes", preco:0.6, tags:["Ajustável"], img:"assets/equipamentos/sapata.png" },
   { id:"rompedor", nome:"Rompedor 10kg", categoria:"Demolição", preco:130, tags:["Elétrico"], img:"assets/equipamentos/rompedor.png" },
   { id:"motobomba", nome:"Motobomba 2\"", categoria:"Energia", preco:110, tags:["Gasolina"], img:"assets/equipamentos/motobomba.png" },
-  { id:"torre", nome:"Torre de Iluminação", categoria:"Eventos", preco:260, tags:["Diesel"], img:"assets/equipamentos/torre.png" }
+  { id:"grade2x1,20", nome:"grade de isolamento 2 x 1,20", categoria:"Eventos", preco:260, tags:["Módulo"], img:"assets/equipamentos/grade2x1,20.png" },
+  { id:"plataformaaereatesoura", nome:"Plataforma aérea tesoura", categoria:"Plataformas", preco:1.0, tags:["Plataforma"], img:"assets/equipamentos/plataformaaereatesoura.png" },
+  { id:"plataformaaereaarticulada", nome:"Plataforma aérea articulada", categoria:"Plataformas", preco:1.0, tags:["Plataforma"], img:"assets/equipamentos/plataformaaereaarticulada.png" }
 ];
 
 function formatPreco(v){
